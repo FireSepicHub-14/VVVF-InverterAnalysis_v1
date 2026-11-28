@@ -15,3 +15,7 @@ output/
 *.wav
 *.csv
 *.xlsx
+
+*.DS_Store
+*.python-version
+*.lock
